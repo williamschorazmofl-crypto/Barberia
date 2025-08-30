@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Barber Continental</title>
+</head>
+<body>
+  <h1>Barber Continental</h1>
+  <div>
+    <a href="https://www.facebook.com/profile.php?id=61579708844665" target="_blank">Facebook</a>
+    <a href="https://www.instagram.com/barberiacontinentalfl?igsh=N3pjOTdidmNxeGc4" target="_blank">Instagram</a>
+    <a href="https://wa.link/we401w" target="_blank">WhatsApp</a>
+    <a href="https://maps.app.goo.gl/wRhonDpKaBjBaCvQ8" target="_blank">Ubicación</a>
+  </div>
+</body>
+</html>
